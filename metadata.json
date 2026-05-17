@@ -1,0 +1,8 @@
+{
+  "name": "QuizMaster: School Quiz App",
+  "description": "A comprehensive school quiz application with a teacher panel for quiz creation and a student interface with real-time scoring and QR code access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
